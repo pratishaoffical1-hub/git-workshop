@@ -11,11 +11,13 @@ public class AddTwoNumbers {
         System.out.print("Enter second number: ");
         int num2 = sc.nextInt();
 
-        // Calculate sum
+        
         int sum = num1 + num2;
+        int Sub =num1 -num2;
 
-        // Display result
+     
         System.out.println("Sum = " + sum);
+        System.out.println("Subtraction = " + Sub);
 
         sc.close();
     }
