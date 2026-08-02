@@ -4,5 +4,6 @@ public class Student {
         System.out.println("College: SANN College");
         System.out.println("Semester: 4th");
         System.out.println("Address: Dahachowk");
+        System.out.println("Age: 20");
     }
 }
