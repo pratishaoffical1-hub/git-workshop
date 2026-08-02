@@ -15,11 +15,14 @@ public class AddTwoNumbers {
         int sum = num1 + num2;
         int Sub =num1 -num2;
         int mul =num1 * num2;
+        int divide =num2/num1;
 
      
         System.out.println("Sum = " + sum);
         System.out.println("Subtraction = " + Sub);
-         System.out.println("Multiply = " + mul);
+        System.out.println("Multiply = " + mul);
+        System.out.println("Divide = " + divide);
+
 
         sc.close();
     }
