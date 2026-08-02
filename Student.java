@@ -3,5 +3,6 @@ public class Student {
         System.out.println("Name: Pratisha");
         System.out.println("College: SANN College");
         System.out.println("Semester: 4th");
+        System.out.println("Address: Dahachowk");
     }
 }
