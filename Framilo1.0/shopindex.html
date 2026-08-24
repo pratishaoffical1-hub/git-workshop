@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Shop</title> 
+
+<!--Google Font-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+<!--Icons-->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!--External CSS-->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FARMILO LOGO -->
+
+<header class="shop-header">
+
+    <div class="shop-logo">
+
+        <i class="fa-solid fa-leaf"></i>
+
+        <span>Farmilo</span>
+
+    </div>
+
+</header>
+
+    <section class="shop-hero">
+
+    <div class="hero-container">
+
+        <h1>Shop Fresh Produce</h1>
+
+        <p>
+            Browse our selection of farm-fresh products
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Cart icon -->
+<div class="cart-icon" id="cartIcon">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cartCount">0</span>
+</div>
+
+<!-- Add to cart notification -->
+<div id="cartNotification" class="cart-notification">
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <span id="notificationText">
+        Product added to cart!
+    </span>
+</div>
+
+<!-- Cart panel overlay -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- Cart panel -->
+<div class="cart-panel" id="cartPanel">
+
+    <div class="cart-panel-header">
+        <h2>Your Cart</h2>
+        <button class="close-cart-btn" id="closeCart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <!-- Cart items injected by JS -->
+    </div>
+
+    <div class="cart-panel-footer">
+        <div class="cart-total-row">
+            <span>Total</span>
+            <span id="cartTotal">Rs.0.00</span>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn">
+            Checkout
+        </button>
+    </div>
+
+</div>
+
+    <!--SHOPE Page-->
+    <main class ="shop-container">
+
+        <!--search and filter section-->
+        <section class="filter-box">
+            <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+            type="text"
+            id="searchInput"
+            placeholder="search products or farmers...">
+            </div>
+
+            <!--Catergory filter-->
+            <div class="select-box">
+                <select id="categoryFilter">
+                    <option value="all"> All Categories</option>
+                    <option value="Vegetables"> Vegetables </option>
+                    <option value="Fruits"> Fruits </option>
+                    <option value="Poultry"> Poultry </option>                  
+                </select>
+
+                <i class ="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <!--Farmer Filter-->
+            <div class = "select-box">
+                <select id="farmerFilter">
+
+                    <option value="all"> All Farmers </option>
+                    <option value="sishan Baniya"> Sishan Baniya </option>
+                    <option value="Shreemaya Thakuri "> Shreemaya Thakuri </option>
+                    <option value="Ramhari Bhattari"> Ramhari Bhattari </option>
+                    <option value="Chandra Syangtan"> Chandra Syangtan </option>
+                </select>
+
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+             <!-- Sort -->
+            <div class="select-box">
+
+                <select id="sortFilter">
+                    <option value="default">Default</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+
+                     <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!--Number of Products-->
+        <p class ="product-count" id="productCount">
+            Showing 12 products
+        </p>
+
+        <!--Product Cards javascript-->
+        <section class="product-grid" id="productGrid">
+    </section>
+
+    </main>
+    <script src="script.js"></script> 
+</body>
+</html>
