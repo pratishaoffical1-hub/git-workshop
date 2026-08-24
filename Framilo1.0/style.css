@@ -13,6 +13,8 @@ body {
     min-height: 100vh;
 }
 
+
+
 /* Leaf icon */
 
 .logo i {
@@ -36,11 +38,22 @@ body {
 
 /* Logo */
 
-.shop-logo {
+/* Header inner wrapper */
+
+.header-inner {
     max-width: 1320px;
     height: 100%;
     margin: 0 auto;
     padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+
+.shop-logo {
+    height: 100%;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -49,6 +62,26 @@ body {
     color: #26352d;
 }
 
+/* Navigation */
+
+.shop-nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.shop-nav a {
+    text-decoration: none;
+    color: #4b5c53;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.shop-nav a:hover,
+.shop-nav a.active {
+    color: #4caf78;
+}
 /* Leaf icon */
 
 .shop-logo i {

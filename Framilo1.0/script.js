@@ -20,7 +20,7 @@ const products = [
         image: "https://images.unsplash.com/photo-1576045057995-568f588f82fb?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
-        name: "Farm Fresh Eggs",
+        name: " Hen Eggs",
         category: "Poultry",
         farmer: "Chandra Syangtan",
         farm: "Green Valley Farm",
@@ -52,7 +52,7 @@ const products = [
     {
         name: "Fresh Strawberries",
         category: "Fruits",
-        farmer: "ShreeMaya ",
+        farmer: "ShreeMaya Thakuri ",
         farm: "Sarah Green",
         price: 200,
         rating: 5,
@@ -72,7 +72,7 @@ const products = [
     {
         name: "Fresh Oranges",
         category: "Fruits",
-        farmer: "ShreeMaya",
+        farmer: "ShreeMaya Thakuri",
         farm: "Green Valley Farm",
         price: 200,
         rating: 4.7,
@@ -88,6 +88,37 @@ const products = [
         rating: 4.6,
         image: "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?auto=format&fit=crop&w=800&q=80"
     },
+
+    {
+        name: " Ducks  Eggs",
+        category: "Poultry",
+        farmer: "Chandra Syangtan",
+        farm: "Green Valley Farm",
+        price: 500,
+        rating: 4.9,
+        image: "https://media.istockphoto.com/id/625802924/photo/duck-and-hen-eggs.webp?a=1&b=1&s=612x612&w=0&k=20&c=Tq53prP0uV_rADkZHB976QZWUNGFZLH1_--1MHtJNfA="
+    },
+
+     {
+        name: " Quail Eggs",
+        category: "Poultry",
+        farmer: "Chandra Syangtan",
+        farm: "Green Valley Farm",
+        price: 500,
+        rating: 4.9,
+        image: "https://media.istockphoto.com/id/1227608768/photo/quail-eggs.jpg?s=2048x2048&w=is&k=20&c=UEw7d6odJfimMlJ5fA-s5PnvwJXaia5ebbkD0R-UNiM="
+    },
+
+     {
+        name: " Fresh Cauliflower",
+        category: "Vegetables",
+        farmer: "Sishan Baniya",
+        farm: "Green Valley Farm",
+        price: 200,
+        rating: 5,
+        image: "https://images.unsplash.com/photo-1566842600175-97dca489844f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2F1bGlmbG93ZXJ8ZW58MHx8MHx8fDA%3D"
+    },
+
 
 ];
 
@@ -647,10 +678,8 @@ function filterProducts() {
 
 
         const matchesFarmer =
-            selectedFarmer === "all" ||
-
-            product.farmer === selectedFarmer;
-
+    selectedFarmer === "all" ||
+    product.farmer.trim().toLowerCase() === selectedFarmer.trim().toLowerCase();
 
         return (
             matchesSearch &&
